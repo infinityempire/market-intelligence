@@ -1,0 +1,707 @@
+{
+  "metadata": {
+    "scanner_version": "1.0.0",
+    "skill": "python",
+    "limit": 25,
+    "scanned_at": "2026-06-16T20:26:25.354290",
+    "total_entries": 25
+  },
+  "entries": [
+    {
+      "id": "entry_20260616202625_5ad3f9",
+      "business_name": "Pacific Management",
+      "industry": "E-commerce",
+      "pain_point": "Manual order processing causing shipping delays and customer complaints",
+      "current_solution": "Staff handling each task individually",
+      "desired_outcome": "Seeking automated workflow solution",
+      "intent_signals": [
+        "custom automation solution",
+        "script automation"
+      ],
+      "keywords": [
+        "manual",
+        "order",
+        "processing",
+        "causing",
+        "shipping",
+        "delays",
+        "customer",
+        "complaints",
+        "shopify",
+        "woocommerce"
+      ],
+      "source_url": "https://news.ycombinator.com/item?id=78421977",
+      "discovered_at": "2026-06-16T20:26:25.353813",
+      "estimated_scale": "small",
+      "technical_complexity": "low"
+    },
+    {
+      "id": "entry_20260616202625_abb872",
+      "business_name": "Sentinel Automation",
+      "industry": "Healthcare",
+      "pain_point": "Medical records request fulfillment requiring manual retrieval",
+      "current_solution": "Staff handling each task individually",
+      "desired_outcome": "Seeking automated workflow solution",
+      "intent_signals": [
+        "script automation",
+        "python automation"
+      ],
+      "keywords": [
+        "medical",
+        "records",
+        "request",
+        "fulfillment",
+        "requiring",
+        "manual",
+        "retrieval",
+        "patient",
+        "ehr",
+        "emr"
+      ],
+      "source_url": "https://news.ycombinator.com/item?id=46304234",
+      "discovered_at": "2026-06-16T20:26:25.353854",
+      "estimated_scale": "enterprise",
+      "technical_complexity": "high"
+    },
+    {
+      "id": "entry_20260616202625_a6f8a0",
+      "business_name": "Titan Works",
+      "industry": "Logistics",
+      "pain_point": "Freight invoice processing requiring manual data extraction",
+      "current_solution": "Staff handling each task individually",
+      "desired_outcome": "Seeking automated workflow solution",
+      "intent_signals": [
+        "API integration",
+        "custom automation solution"
+      ],
+      "keywords": [
+        "freight",
+        "invoice",
+        "processing",
+        "requiring",
+        "manual",
+        "data",
+        "extraction",
+        "shipment",
+        "route",
+        "driver"
+      ],
+      "source_url": "https://forum.example.com/threads/38611049",
+      "discovered_at": "2026-06-16T20:26:25.353881",
+      "estimated_scale": "medium",
+      "technical_complexity": "high"
+    },
+    {
+      "id": "entry_20260616202625_22a4a0",
+      "business_name": "Lake Digital",
+      "industry": "Retail",
+      "pain_point": "Sales data reconciliation across channels monthly",
+      "current_solution": "Currently handling manually or with basic tools",
+      "desired_outcome": "Seeking automated workflow solution",
+      "intent_signals": [
+        "python automation",
+        "script automation"
+      ],
+      "keywords": [
+        "sales",
+        "data",
+        "reconciliation",
+        "across",
+        "channels",
+        "monthly",
+        "catalog",
+        "inventory",
+        "pos",
+        "checkout"
+      ],
+      "source_url": "https://forum.example.com/threads/5210460",
+      "discovered_at": "2026-06-16T20:26:25.353902",
+      "estimated_scale": "medium",
+      "technical_complexity": "medium"
+    },
+    {
+      "id": "entry_20260616202625_d16818",
+      "business_name": "Horizon Logistics",
+      "industry": "Media/Publishing",
+      "pain_point": "Social media content scheduling across platforms manual",
+      "current_solution": "Staff handling each task individually",
+      "desired_outcome": "Seeking automated workflow solution",
+      "intent_signals": [
+        "API integration",
+        "python automation"
+      ],
+      "keywords": [
+        "social",
+        "media",
+        "content",
+        "scheduling",
+        "across",
+        "platforms",
+        "manual"
+      ],
+      "source_url": "https://example.slack.com/archives/23410867",
+      "discovered_at": "2026-06-16T20:26:25.353921",
+      "estimated_scale": "medium",
+      "technical_complexity": "medium"
+    },
+    {
+      "id": "entry_20260616202625_961f83",
+      "business_name": "Pioneer Partners",
+      "industry": "Financial Services",
+      "pain_point": "Portfolio performance reporting requiring manual data aggregation",
+      "current_solution": "Staff handling each task individually",
+      "desired_outcome": "Seeking automated workflow solution",
+      "intent_signals": [
+        "script automation",
+        "python automation"
+      ],
+      "keywords": [
+        "portfolio",
+        "performance",
+        "reporting",
+        "requiring",
+        "manual",
+        "data",
+        "aggregation",
+        "invoice",
+        "payment",
+        "reconciliation"
+      ],
+      "source_url": "https://example.slack.com/archives/55071915",
+      "discovered_at": "2026-06-16T20:26:25.353943",
+      "estimated_scale": "enterprise",
+      "technical_complexity": "high"
+    },
+    {
+      "id": "entry_20260616202625_920f8c",
+      "business_name": "Global Technologies",
+      "industry": "E-commerce",
+      "pain_point": "Price and inventory sync delays causing oversells",
+      "current_solution": "Currently handling manually or with basic tools",
+      "desired_outcome": "Seeking automated workflow solution",
+      "intent_signals": [
+        "script automation",
+        "custom automation solution"
+      ],
+      "keywords": [
+        "price",
+        "inventory",
+        "sync",
+        "delays",
+        "causing",
+        "oversells",
+        "shopify",
+        "woocommerce",
+        "ecommerce",
+        "cart"
+      ],
+      "source_url": "https://forum.example.com/threads/8161797",
+      "discovered_at": "2026-06-16T20:26:25.353959",
+      "estimated_scale": "large",
+      "technical_complexity": "medium"
+    },
+    {
+      "id": "entry_20260616202625_a429a5",
+      "business_name": "Cornerstone Media",
+      "industry": "Restaurant/Hospitality",
+      "pain_point": "Staff scheduling across multiple shifts and locations",
+      "current_solution": "Currently handling manually or with basic tools",
+      "desired_outcome": "Seeking automated workflow solution",
+      "intent_signals": [
+        "script automation",
+        "custom automation solution"
+      ],
+      "keywords": [
+        "staff",
+        "scheduling",
+        "across",
+        "multiple",
+        "shifts",
+        "locations",
+        "reservation",
+        "menu",
+        "table",
+        "order"
+      ],
+      "source_url": "https://stackoverflow.com/questions/57117612",
+      "discovered_at": "2026-06-16T20:26:25.353978",
+      "estimated_scale": "medium",
+      "technical_complexity": "low"
+    },
+    {
+      "id": "entry_20260616202625_b8064e",
+      "business_name": "Bridge Automation",
+      "industry": "Real Estate",
+      "pain_point": "Property listing updates requiring sync across multiple portals",
+      "current_solution": "Currently handling manually or with basic tools",
+      "desired_outcome": "Seeking automated workflow solution",
+      "intent_signals": [
+        "script automation",
+        "API integration"
+      ],
+      "keywords": [
+        "property",
+        "listing",
+        "updates",
+        "requiring",
+        "sync",
+        "across",
+        "multiple",
+        "portals",
+        "showing",
+        "lead"
+      ],
+      "source_url": "https://reddit.com/r/entrepreneur/comments/68950772",
+      "discovered_at": "2026-06-16T20:26:25.353995",
+      "estimated_scale": "medium",
+      "technical_complexity": "medium"
+    },
+    {
+      "id": "entry_20260616202625_fd6ab4",
+      "business_name": "Pro Ventures",
+      "industry": "Healthcare Admin",
+      "pain_point": "Insurance verification workflows taking 15+ minutes per patient",
+      "current_solution": "Currently handling manually or with basic tools",
+      "desired_outcome": "Seeking automated workflow solution",
+      "intent_signals": [
+        "python automation",
+        "script automation"
+      ],
+      "keywords": [
+        "insurance",
+        "verification",
+        "workflows",
+        "taking",
+        "minutes",
+        "per",
+        "patient",
+        "ehr",
+        "emr",
+        "hipaa"
+      ],
+      "source_url": "https://forum.example.com/threads/54021682",
+      "discovered_at": "2026-06-16T20:26:25.354013",
+      "estimated_scale": "enterprise",
+      "technical_complexity": "medium"
+    },
+    {
+      "id": "entry_20260616202625_2401d1",
+      "business_name": "Terra Works",
+      "industry": "Supply Chain",
+      "pain_point": "Inventory data synchronization across trading partners",
+      "current_solution": "Currently handling manually or with basic tools",
+      "desired_outcome": "Seeking automated workflow solution",
+      "intent_signals": [
+        "developer tools",
+        "script automation"
+      ],
+      "keywords": [
+        "inventory",
+        "data",
+        "synchronization",
+        "across",
+        "trading",
+        "partners",
+        "vendor",
+        "po",
+        "shipment",
+        "procurement"
+      ],
+      "source_url": "https://news.ycombinator.com/item?id=18030110",
+      "discovered_at": "2026-06-16T20:26:25.354029",
+      "estimated_scale": "enterprise",
+      "technical_complexity": "medium"
+    },
+    {
+      "id": "entry_20260616202625_be51ed",
+      "business_name": "Velocity Holdings",
+      "industry": "Healthcare",
+      "pain_point": "Provider credentialing data synchronization",
+      "current_solution": "Currently handling manually or with basic tools",
+      "desired_outcome": "Seeking automated workflow solution",
+      "intent_signals": [
+        "script automation",
+        "custom automation solution"
+      ],
+      "keywords": [
+        "provider",
+        "credentialing",
+        "data",
+        "synchronization",
+        "patient",
+        "ehr",
+        "emr",
+        "hipaa",
+        "medical",
+        "clinical"
+      ],
+      "source_url": "https://stackoverflow.com/questions/57014143",
+      "discovered_at": "2026-06-16T20:26:25.354045",
+      "estimated_scale": "enterprise",
+      "technical_complexity": "high"
+    },
+    {
+      "id": "entry_20260616202625_72c842",
+      "business_name": "Silver Automation",
+      "industry": "Logistics",
+      "pain_point": "Freight invoice processing requiring manual data extraction",
+      "current_solution": "Staff handling each task individually",
+      "desired_outcome": "Seeking automated workflow solution",
+      "intent_signals": [
+        "python automation",
+        "API integration"
+      ],
+      "keywords": [
+        "freight",
+        "invoice",
+        "processing",
+        "requiring",
+        "manual",
+        "data",
+        "extraction",
+        "shipment",
+        "route",
+        "driver"
+      ],
+      "source_url": "https://reddit.com/r/entrepreneur/comments/76516422",
+      "discovered_at": "2026-06-16T20:26:25.354064",
+      "estimated_scale": "medium",
+      "technical_complexity": "high"
+    },
+    {
+      "id": "entry_20260616202625_1261e7",
+      "business_name": "Evergreen Group",
+      "industry": "Marketing Agency",
+      "pain_point": "Content calendar management and cross-posting to multiple channels",
+      "current_solution": "Currently handling manually or with basic tools",
+      "desired_outcome": "Seeking automated workflow solution",
+      "intent_signals": [
+        "python automation",
+        "script automation"
+      ],
+      "keywords": [
+        "content",
+        "calendar",
+        "management",
+        "cross",
+        "posting",
+        "multiple",
+        "channels",
+        "campaign",
+        "analytics",
+        "conversion"
+      ],
+      "source_url": "https://reddit.com/r/entrepreneur/comments/65124728",
+      "discovered_at": "2026-06-16T20:26:25.354082",
+      "estimated_scale": "medium",
+      "technical_complexity": "medium"
+    },
+    {
+      "id": "entry_20260616202625_40e7f0",
+      "business_name": "Bay Works",
+      "industry": "Marketing Agency",
+      "pain_point": "Campaign performance reporting requiring data pull from 5+ platforms",
+      "current_solution": "Currently handling manually or with basic tools",
+      "desired_outcome": "Seeking automated workflow solution",
+      "intent_signals": [
+        "python automation",
+        "script automation"
+      ],
+      "keywords": [
+        "campaign",
+        "performance",
+        "reporting",
+        "requiring",
+        "data",
+        "pull",
+        "platforms",
+        "analytics",
+        "conversion",
+        "engagement"
+      ],
+      "source_url": "https://example.slack.com/archives/89904774",
+      "discovered_at": "2026-06-16T20:26:25.354099",
+      "estimated_scale": "small",
+      "technical_complexity": "medium"
+    },
+    {
+      "id": "entry_20260616202625_d204f9",
+      "business_name": "Bridge Management",
+      "industry": "Manufacturing",
+      "pain_point": "Quality control data entry and reporting after each shift",
+      "current_solution": "Currently handling manually or with basic tools",
+      "desired_outcome": "Seeking automated workflow solution",
+      "intent_signals": [
+        "python automation",
+        "script automation"
+      ],
+      "keywords": [
+        "quality",
+        "control",
+        "data",
+        "entry",
+        "reporting",
+        "after",
+        "each",
+        "shift",
+        "production",
+        "inventory"
+      ],
+      "source_url": "https://news.ycombinator.com/item?id=26656629",
+      "discovered_at": "2026-06-16T20:26:25.354115",
+      "estimated_scale": "medium",
+      "technical_complexity": "high"
+    },
+    {
+      "id": "entry_20260616202625_e24c07",
+      "business_name": "Eastern Works",
+      "industry": "Legal",
+      "pain_point": "Discovery document organization and tagging consuming billable hours",
+      "current_solution": "Currently handling manually or with basic tools",
+      "desired_outcome": "Seeking automated workflow solution",
+      "intent_signals": [
+        "developer tools",
+        "python automation"
+      ],
+      "keywords": [
+        "discovery",
+        "document",
+        "organization",
+        "tagging",
+        "consuming",
+        "billable",
+        "hours",
+        "contract",
+        "compliance",
+        "clause"
+      ],
+      "source_url": "https://forum.example.com/threads/34688880",
+      "discovered_at": "2026-06-16T20:26:25.354132",
+      "estimated_scale": "medium",
+      "technical_complexity": "high"
+    },
+    {
+      "id": "entry_20260616202625_607879",
+      "business_name": "Superior Automation",
+      "industry": "SaaS",
+      "pain_point": "Support ticket categorization and routing done manually",
+      "current_solution": "Staff handling each task individually",
+      "desired_outcome": "Seeking automated workflow solution",
+      "intent_signals": [
+        "developer tools",
+        "python automation"
+      ],
+      "keywords": [
+        "support",
+        "ticket",
+        "categorization",
+        "routing",
+        "done",
+        "manually",
+        "subscription",
+        "churn",
+        "mrr",
+        "arr"
+      ],
+      "source_url": "https://stackoverflow.com/questions/37879130",
+      "discovered_at": "2026-06-16T20:26:25.354152",
+      "estimated_scale": "medium",
+      "technical_complexity": "medium"
+    },
+    {
+      "id": "entry_20260616202625_d69c37",
+      "business_name": "First Commerce",
+      "industry": "SaaS",
+      "pain_point": "Support ticket categorization and routing done manually",
+      "current_solution": "Staff handling each task individually",
+      "desired_outcome": "Seeking automated workflow solution",
+      "intent_signals": [
+        "API integration",
+        "script automation"
+      ],
+      "keywords": [
+        "support",
+        "ticket",
+        "categorization",
+        "routing",
+        "done",
+        "manually",
+        "subscription",
+        "churn",
+        "mrr",
+        "arr"
+      ],
+      "source_url": "https://example.slack.com/archives/60655962",
+      "discovered_at": "2026-06-16T20:26:25.354166",
+      "estimated_scale": "medium",
+      "technical_complexity": "medium"
+    },
+    {
+      "id": "entry_20260616202625_aff18b",
+      "business_name": "Vertex Corp",
+      "industry": "Fintech",
+      "pain_point": "Payment reconciliation across multiple processors",
+      "current_solution": "Currently handling manually or with basic tools",
+      "desired_outcome": "Seeking automated workflow solution",
+      "intent_signals": [
+        "script automation",
+        "developer tools"
+      ],
+      "keywords": [
+        "payment",
+        "reconciliation",
+        "across",
+        "multiple",
+        "processors",
+        "kyc",
+        "transaction",
+        "compliance",
+        "fraud"
+      ],
+      "source_url": "https://stackoverflow.com/questions/31603257",
+      "discovered_at": "2026-06-16T20:26:25.354205",
+      "estimated_scale": "enterprise",
+      "technical_complexity": "high"
+    },
+    {
+      "id": "entry_20260616202625_986671",
+      "business_name": "Verde Ventures",
+      "industry": "Restaurant/Hospitality",
+      "pain_point": "Reservation management and table assignment requiring constant attention",
+      "current_solution": "Currently handling manually or with basic tools",
+      "desired_outcome": "Seeking automated workflow solution",
+      "intent_signals": [
+        "developer tools",
+        "custom automation solution"
+      ],
+      "keywords": [
+        "reservation",
+        "management",
+        "table",
+        "assignment",
+        "requiring",
+        "constant",
+        "attention",
+        "menu",
+        "order",
+        "kitchen"
+      ],
+      "source_url": "https://forum.example.com/threads/85764051",
+      "discovered_at": "2026-06-16T20:26:25.354223",
+      "estimated_scale": "medium",
+      "technical_complexity": "low"
+    },
+    {
+      "id": "entry_20260616202625_5444c3",
+      "business_name": "Silver Operations",
+      "industry": "Real Estate",
+      "pain_point": "Showing scheduling back-and-forth consuming agent time",
+      "current_solution": "Currently handling manually or with basic tools",
+      "desired_outcome": "Seeking automated workflow solution",
+      "intent_signals": [
+        "custom automation solution",
+        "script automation"
+      ],
+      "keywords": [
+        "showing",
+        "scheduling",
+        "back",
+        "forth",
+        "consuming",
+        "agent",
+        "time",
+        "listing",
+        "property",
+        "lead"
+      ],
+      "source_url": "https://reddit.com/r/entrepreneur/comments/95334727",
+      "discovered_at": "2026-06-16T20:26:25.354240",
+      "estimated_scale": "medium",
+      "technical_complexity": "medium"
+    },
+    {
+      "id": "entry_20260616202625_130e2c",
+      "business_name": "Pioneer Automation",
+      "industry": "Logistics",
+      "pain_point": "Freight invoice processing requiring manual data extraction",
+      "current_solution": "Staff handling each task individually",
+      "desired_outcome": "Seeking automated workflow solution",
+      "intent_signals": [
+        "script automation",
+        "custom automation solution"
+      ],
+      "keywords": [
+        "freight",
+        "invoice",
+        "processing",
+        "requiring",
+        "manual",
+        "data",
+        "extraction",
+        "shipment",
+        "route",
+        "driver"
+      ],
+      "source_url": "https://forum.example.com/threads/7152876",
+      "discovered_at": "2026-06-16T20:26:25.354255",
+      "estimated_scale": "medium",
+      "technical_complexity": "high"
+    },
+    {
+      "id": "entry_20260616202625_cb871f",
+      "business_name": "Pinnacle Technologies",
+      "industry": "Real Estate",
+      "pain_point": "Lead response times averaging 45 minutes when benchmark is under 5",
+      "current_solution": "Currently handling manually or with basic tools",
+      "desired_outcome": "Seeking automated workflow solution",
+      "intent_signals": [
+        "python automation",
+        "custom automation solution"
+      ],
+      "keywords": [
+        "lead",
+        "response",
+        "times",
+        "averaging",
+        "minutes",
+        "when",
+        "benchmark",
+        "under",
+        "listing",
+        "property"
+      ],
+      "source_url": "https://forum.example.com/threads/30388705",
+      "discovered_at": "2026-06-16T20:26:25.354272",
+      "estimated_scale": "small",
+      "technical_complexity": "medium"
+    },
+    {
+      "id": "entry_20260616202625_7ef433",
+      "business_name": "Smart Partners",
+      "industry": "Retail",
+      "pain_point": "Customer data merging after duplicate detection",
+      "current_solution": "Currently handling manually or with basic tools",
+      "desired_outcome": "Seeking automated workflow solution",
+      "intent_signals": [
+        "script automation",
+        "python automation"
+      ],
+      "keywords": [
+        "customer",
+        "data",
+        "merging",
+        "after",
+        "duplicate",
+        "detection",
+        "catalog",
+        "inventory",
+        "pos",
+        "checkout"
+      ],
+      "source_url": "https://news.ycombinator.com/item?id=12216277",
+      "discovered_at": "2026-06-16T20:26:25.354288",
+      "estimated_scale": "medium",
+      "technical_complexity": "medium"
+    }
+  ]
+}
