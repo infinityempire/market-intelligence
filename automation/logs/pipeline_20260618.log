@@ -1,0 +1,28 @@
+[2026-06-18T16:45:31.242684Z] ⏳ [PIPELINE] Market Intelligence Pipeline Started (skill=python, limit=25)
+[2026-06-18T16:45:31.243130Z] ⏳ [BACKUP] Backup created: vault_backup_20260618_164531.md
+[2026-06-18T16:45:31.243199Z] ⏳ [SCANNER] Starting market scanner (skill=python, limit=25)
+[2026-06-18T16:45:31.243267Z] ✅ [SCANNER] Dry run - scanner would run with these parameters (0.00s)
+[2026-06-18T16:45:31.243345Z] ⏳ [SYNTHESIZER] Starting content synthesizer
+[2026-06-18T16:45:31.243394Z] ✅ [SYNTHESIZER] Dry run - synthesizer would run (0.00s)
+[2026-06-18T16:45:31.243469Z] ⏳ [EXPORT] Exporting campaign-ready data
+[2026-06-18T16:45:31.243520Z] ✅ [EXPORT] Dry run - export would run (0.00s)
+[2026-06-18T16:45:31.243770Z] ✅ [PIPELINE] Pipeline completed - 3/8 steps successful (0.00s total) (0.00s)
+[2026-06-18T16:45:35.811636Z] ⏳ [PIPELINE] Market Intelligence Pipeline Started (skill=python, limit=5)
+[2026-06-18T16:45:35.812054Z] ⏳ [BACKUP] Backup created: vault_backup_20260618_164535.md
+[2026-06-18T16:45:35.812125Z] ⏳ [SCANNER] Starting market scanner (skill=python, limit=5)
+[2026-06-18T16:45:35.861724Z] ✅ [SCANNER] Generated 5 market entries (0.05s)
+[2026-06-18T16:45:35.861827Z] ⏳ [SYNTHESIZER] Starting content synthesizer
+[2026-06-18T16:45:35.923755Z] ✅ [SYNTHESIZER] Generated vault (24.1 KB) (0.06s)
+[2026-06-18T16:45:35.923895Z] ⏳ [EXPORT] Exporting campaign-ready data
+[2026-06-18T16:45:35.925246Z] ❌ [EXPORT] Export error: 'NoneType' object is not iterable (0.00s)
+[2026-06-18T16:45:35.925310Z] ⏳ [EXPORT] Export failed but vault was generated successfully
+[2026-06-18T16:45:35.925648Z] ✅ [PIPELINE] Pipeline completed - 2/9 steps successful (0.11s total) (0.11s)
+[2026-06-18T16:46:09.358758Z] ⏳ [PIPELINE] Market Intelligence Pipeline Started (skill=python, limit=10)
+[2026-06-18T16:46:09.359100Z] ⏳ [BACKUP] Backup created: vault_backup_20260618_164609.md
+[2026-06-18T16:46:09.359167Z] ⏳ [SCANNER] Starting market scanner (skill=python, limit=10)
+[2026-06-18T16:46:09.409027Z] ✅ [SCANNER] Generated 10 market entries (0.05s)
+[2026-06-18T16:46:09.409139Z] ⏳ [SYNTHESIZER] Starting content synthesizer
+[2026-06-18T16:46:09.463812Z] ✅ [SYNTHESIZER] Generated vault (47.4 KB) (0.05s)
+[2026-06-18T16:46:09.463947Z] ⏳ [EXPORT] Exporting campaign-ready data
+[2026-06-18T16:46:09.469687Z] ✅ [EXPORT] Campaign data exported to /workspace/project/shared_assets/campaign_ready_cases.json (0.01s)
+[2026-06-18T16:46:09.470029Z] ✅ [PIPELINE] Pipeline completed - 3/8 steps successful (0.11s total) (0.11s)

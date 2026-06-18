@@ -1,0 +1,28 @@
+# =============================================================================
+# Market Intelligence Pipeline - Systemd Timer
+# =============================================================================
+#
+# This timer runs the market intelligence pipeline every 6 hours.
+#
+# Installation:
+# 1. Copy both .service and .timer files to /etc/systemd/system/
+# 2. Run: sudo systemctl daemon-reload
+# 3. Enable: sudo systemctl enable market-pipeline.timer
+# 4. Start: sudo systemctl start market-pipeline.timer
+#
+# Check status: systemctl status market-pipeline.timer
+# View logs: journalctl -u market-pipeline.service
+# =============================================================================
+
+[Unit]
+Description=Market Intelligence Pipeline Timer (Every 6 Hours)
+Requires=market-pipeline.service
+
+[Timer]
+# Run every 6 hours
+OnBootSec=5min
+OnUnitActiveSec=6h
+Unit=market-pipeline.service
+
+[Install]
+WantedBy=timers.target

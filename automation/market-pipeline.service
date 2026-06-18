@@ -1,0 +1,36 @@
+# =============================================================================
+# Market Intelligence Pipeline - Systemd Service Configuration
+# =============================================================================
+#
+# Installation:
+# 1. Copy this file to /etc/systemd/system/market-pipeline.service
+# 2. Edit the paths below to match your installation
+# 3. Run: sudo systemctl daemon-reload
+# 4. Enable: sudo systemctl enable market-pipeline
+# 5. Start: sudo systemctl start market-pipeline
+#
+# Timer for scheduled execution (recommended):
+# 1. Copy market-pipeline.timer to /etc/systemd/system/
+# 2. Run: sudo systemctl daemon-reload
+# 3. Enable timer: sudo systemctl enable market-pipeline.timer
+# =============================================================================
+
+[Unit]
+Description=Market Intelligence Pipeline
+After=network.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/workspace/project
+ExecStart=/usr/bin/python3 /workspace/project/automation/market_pipeline.py
+User=openhands
+StandardOutput=append:/workspace/project/automation/logs/service.log
+StandardError=append:/workspace/project/automation/logs/service.log
+Environment="PYTHONUNBUFFERED=1"
+
+# Restart on failure (optional)
+Restart=on-failure
+RestartSec=60
+
+[Install]
+WantedBy=multi-user.target

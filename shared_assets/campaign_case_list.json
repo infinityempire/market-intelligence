@@ -1,0 +1,72 @@
+[
+  {
+    "title": "Smart Media: Automating Customer Management",
+    "industry": "E-commerce",
+    "category": "Customer Management",
+    "scale": "Medium",
+    "summary": "Customer lifecycle management involves numerous touchpoints that, when managed manually, create inconsistent experiences and operational overhead that limits scaling potential.\n\n### Efficiency Impacts..."
+  },
+  {
+    "title": "Global Commerce: Automating Data Processing",
+    "industry": "Healthcare Admin",
+    "category": "Data Processing",
+    "scale": "Medium",
+    "summary": "Manual forms requiring manual creates a continuous tax on productivity. Each transaction requires human attention, slowing throughput and introducing opportunities for error that compound over time.\n\n..."
+  },
+  {
+    "title": "Beacon Consulting: Automating Scheduling",
+    "industry": "Marketing Agency",
+    "category": "Scheduling",
+    "scale": "Small",
+    "summary": "Scheduling coordination consumes disproportionate time relative to its complexity. Manual scheduling creates back-and-forth friction that scales poorly with team size.\n\n### Efficiency Impacts\n\n- Direc..."
+  },
+  {
+    "title": "Sierra Dynamics: Automating Communication",
+    "industry": "Real Estate",
+    "category": "Communication",
+    "scale": "Small",
+    "summary": "Communication bottlenecks create ripple effects throughout the organization. Response delays cascade into missed opportunities and strained customer relationships.\n\n### Efficiency Impacts\n\n- Direct la..."
+  },
+  {
+    "title": "Ridge Insights: Automating Financial Processes",
+    "industry": "Financial Services",
+    "category": "Financial Processes",
+    "scale": "Large",
+    "summary": "Financial processes demand accuracy and timeliness. Manual handling introduces error risk that ranges from minor inconveniences to serious compliance concerns.\n\n### Efficiency Impacts\n\n- Direct labor ..."
+  },
+  {
+    "title": "Trident Technologies: Automating General",
+    "industry": "Logistics",
+    "category": "General",
+    "scale": "Medium",
+    "summary": "This operational challenge creates ongoing friction that compounds as the business grows, creating unsustainable workload patterns.\n\n### Efficiency Impacts\n\n- Direct labor hours diverted from strategi..."
+  },
+  {
+    "title": "Keystone Labs: Automating General",
+    "industry": "Restaurant/Hospitality",
+    "category": "General",
+    "scale": "Medium",
+    "summary": "This operational challenge creates ongoing friction that compounds as the business grows, creating unsustainable workload patterns.\n\n### Efficiency Impacts\n\n- Direct labor hours diverted from strategi..."
+  },
+  {
+    "title": "Keystone Operations: Automating Document Management",
+    "industry": "Legal",
+    "category": "Document Management",
+    "scale": "Large",
+    "summary": "Document-intensive processes create administrative burden that grows linearly with business activity, diverting skilled resources from higher-value work.\n\n### Efficiency Impacts\n\n- Direct labor hours ..."
+  },
+  {
+    "title": "Northern Networks: Automating Customer Management",
+    "industry": "SaaS",
+    "category": "Customer Management",
+    "scale": "Medium",
+    "summary": "Customer lifecycle management involves numerous touchpoints that, when managed manually, create inconsistent experiences and operational overhead that limits scaling potential.\n\n### Efficiency Impacts..."
+  },
+  {
+    "title": "Pinnacle Industries: Automating Communication",
+    "industry": "Manufacturing",
+    "category": "Communication",
+    "scale": "Medium",
+    "summary": "Communication bottlenecks create ripple effects throughout the organization. Response delays cascade into missed opportunities and strained customer relationships.\n\n### Efficiency Impacts\n\n- Direct la..."
+  }
+]
